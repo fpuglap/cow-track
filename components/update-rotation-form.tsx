@@ -29,13 +29,13 @@ import { RotationItem } from '@/lib/definitions';
 const UpdateRotationSchema = z.object({
   id: z.string(),
   cattle_group: z.string({
-    required_error: 'Cattle group is required',
+    error: 'Cattle group is required',
   }),
   origin_pasture: z.string({
-    required_error: 'Origin paddock is required',
+    error: 'Origin paddock is required',
   }),
   destination_pasture: z.string({
-    required_error: 'Destination paddock is required',
+    error: 'Destination paddock is required',
   }),
   days_in_pasture: z.coerce
     .number()
